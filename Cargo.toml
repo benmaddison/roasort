@@ -25,6 +25,6 @@ rasn-cms = { git = "https://github.com/benmaddison/rasn.git", branch = "bit-stri
 simple_logger = { version = "^4.0", features = ["stderr"] }
 
 [dev-dependencies]
-assert_cmd = "^2.0"
+assert_cmd = "^2.2"
 predicates = "^3.0"
 version-sync = "^0.9"
